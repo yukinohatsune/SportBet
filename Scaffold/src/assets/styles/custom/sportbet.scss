@@ -1,0 +1,98 @@
+/* SportBet 管理后台页面通用样式 */
+.sb-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 100%;
+}
+
+.sb-filter-card .el-card__body {
+  padding: 16px 18px 2px;
+}
+
+.sb-filter-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 16px;
+}
+
+.sb-filter-form .el-form-item {
+  margin-bottom: 14px;
+}
+
+.sb-table-card .el-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sb-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sb-toolbar-left,
+.sb-toolbar-right {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.sb-pagination {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 4px;
+}
+
+.sb-money {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.sb-money--in {
+  color: var(--el-color-success);
+}
+
+.sb-money--out {
+  color: var(--el-color-danger);
+}
+
+.sb-muted {
+  font-size: 12px;
+  color: var(--art-gray-500);
+}
+
+.sb-tip {
+  padding: 10px 14px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--art-gray-600);
+  background: color-mix(in srgb, var(--el-color-primary) 7%, transparent);
+  border: 1px solid color-mix(in srgb, var(--el-color-primary) 22%, transparent);
+  border-radius: 8px;
+}
+
+.sb-ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sb-code {
+  padding: 2px 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  background: var(--art-gray-200);
+  border-radius: 4px;
+}
+
+.sb-section-title {
+  margin: 0 0 10px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--art-gray-800);
+}
